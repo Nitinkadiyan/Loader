@@ -1,0 +1,40 @@
+body{
+    height:100vh;
+    width: 100vw;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.wrap{
+    /* background-color: red; */
+    /* height: 500px; */
+    animation:rotate 1.6s infinite;
+
+}
+svg{
+    height: 240px;
+    width:240px;
+}
+@keyframes rotate{
+    100%{
+        transform:rotate(360deg);
+    } 
+ } 
+.circular{
+    animation:circular-show 1.6s infinite;
+ }
+@keyframes circular-show{
+   0%{
+    stroke-dasharray: 10,510;
+    stroke-dashoffset: 0;
+   }
+   50%{
+    stroke-dasharray: 170,510;
+    stroke-dashoffset: -250;
+   }
+   100%{
+    stroke-dasharray: 170,510;
+    stroke-dashoffset: -530;
+   }
+
+ }
